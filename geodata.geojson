@@ -1,0 +1,942 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.100361,
+          60.193917
+        ]
+      },
+      "properties": {
+        "id": "engm",
+        "name": "Oslo Lufthavn",
+        "aliases": [
+          "Gardermoen",
+          "OSL",
+          "ENGM"
+        ],
+        "category": "airports",
+        "country": "NO",
+        "iata": "OSL",
+        "icao": "ENGM",
+        "verified": true,
+        "source": "discovered",
+        "category_display": "Airports",
+        "category_icon": "airport",
+        "category_osm_query": "node[aeroway=aerodrome][name~\"^{name}$\",i];"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.2181,
+          60.2934
+        ]
+      },
+      "properties": {
+        "id": "enbr",
+        "name": "Bergen Airport, Flesland",
+        "aliases": [
+          "BGO",
+          "ENBR",
+          "Flesland"
+        ],
+        "category": "airports",
+        "country": "NO",
+        "iata": "BGO",
+        "icao": "ENBR",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6378,
+          58.8767
+        ]
+      },
+      "properties": {
+        "id": "enzv",
+        "name": "Stavanger Airport, Sola",
+        "aliases": [
+          "SVG",
+          "ENZV",
+          "Sola"
+        ],
+        "category": "airports",
+        "country": "NO",
+        "iata": "SVG",
+        "icao": "ENZV",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.9239,
+          63.4578
+        ]
+      },
+      "properties": {
+        "id": "enva",
+        "name": "Trondheim Airport, Værnes",
+        "aliases": [
+          "TRD",
+          "ENVA",
+          "Værnes"
+        ],
+        "category": "airports",
+        "country": "NO",
+        "iata": "TRD",
+        "icao": "ENVA",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.9189,
+          69.6833
+        ]
+      },
+      "properties": {
+        "id": "entc",
+        "name": "Tromsø Airport, Langnes",
+        "aliases": [
+          "TOS",
+          "ENTC"
+        ],
+        "category": "airports",
+        "country": "NO",
+        "iata": "TOS",
+        "icao": "ENTC",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7569,
+          58.5176
+        ]
+      },
+      "properties": {
+        "id": "enkj",
+        "name": "Kristiansand Airport, Kjevik",
+        "aliases": [
+          "KRS",
+          "ENKJ"
+        ],
+        "category": "airports",
+        "country": "NO",
+        "iata": "KRS",
+        "icao": "ENKJ",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.9186,
+          59.6519
+        ]
+      },
+      "properties": {
+        "id": "essa",
+        "name": "Stockholm Arlanda Airport",
+        "aliases": [
+          "ARN",
+          "ESSA",
+          "Arlanda"
+        ],
+        "category": "airports",
+        "country": "SE",
+        "iata": "ARN",
+        "icao": "ESSA",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.9819,
+          57.6628
+        ]
+      },
+      "properties": {
+        "id": "esgg",
+        "name": "Göteborg Landvetter Airport",
+        "aliases": [
+          "GOT",
+          "ESGG",
+          "Landvetter"
+        ],
+        "category": "airports",
+        "country": "SE",
+        "iata": "GOT",
+        "icao": "ESGG",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.6561,
+          55.6181
+        ]
+      },
+      "properties": {
+        "id": "ekch",
+        "name": "Copenhagen Airport, Kastrup",
+        "aliases": [
+          "CPH",
+          "EKCH",
+          "Kastrup"
+        ],
+        "category": "airports",
+        "country": "DK",
+        "iata": "CPH",
+        "icao": "EKCH",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9633,
+          60.3172
+        ]
+      },
+      "properties": {
+        "id": "efhk",
+        "name": "Helsinki-Vantaa Airport",
+        "aliases": [
+          "HEL",
+          "EFHK",
+          "Vantaa"
+        ],
+        "category": "airports",
+        "country": "FI",
+        "iata": "HEL",
+        "icao": "EFHK",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.6056,
+          63.985
+        ]
+      },
+      "properties": {
+        "id": "bikf",
+        "name": "Keflavík International Airport",
+        "aliases": [
+          "KEF",
+          "BIKF"
+        ],
+        "category": "airports",
+        "country": "IS",
+        "iata": "KEF",
+        "icao": "BIKF",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4614,
+          51.4775
+        ]
+      },
+      "properties": {
+        "id": "egll",
+        "name": "London Heathrow Airport",
+        "aliases": [
+          "LHR",
+          "EGLL",
+          "Heathrow"
+        ],
+        "category": "airports",
+        "country": "GB",
+        "iata": "LHR",
+        "icao": "EGLL",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1903,
+          51.1481
+        ]
+      },
+      "properties": {
+        "id": "egkk",
+        "name": "London Gatwick Airport",
+        "aliases": [
+          "LGW",
+          "EGKK",
+          "Gatwick"
+        ],
+        "category": "airports",
+        "country": "GB",
+        "iata": "LGW",
+        "icao": "EGKK",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.275,
+          53.3537
+        ]
+      },
+      "properties": {
+        "id": "egcc",
+        "name": "Manchester Airport",
+        "aliases": [
+          "MAN",
+          "EGCC"
+        ],
+        "category": "airports",
+        "country": "GB",
+        "iata": "MAN",
+        "icao": "EGCC",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.1722,
+          55.95
+        ]
+      },
+      "properties": {
+        "id": "egph",
+        "name": "Edinburgh Airport",
+        "aliases": [
+          "EDI",
+          "EGPH"
+        ],
+        "category": "airports",
+        "country": "GB",
+        "iata": "EDI",
+        "icao": "EGPH",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.7639,
+          52.3086
+        ]
+      },
+      "properties": {
+        "id": "eham",
+        "name": "Amsterdam Airport Schiphol",
+        "aliases": [
+          "AMS",
+          "EHAM",
+          "Schiphol"
+        ],
+        "category": "airports",
+        "country": "NL",
+        "iata": "AMS",
+        "icao": "EHAM",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5622,
+          50.0379
+        ]
+      },
+      "properties": {
+        "id": "eddf",
+        "name": "Frankfurt Airport",
+        "aliases": [
+          "FRA",
+          "EDDF"
+        ],
+        "category": "airports",
+        "country": "DE",
+        "iata": "FRA",
+        "icao": "EDDF",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.7861,
+          48.3538
+        ]
+      },
+      "properties": {
+        "id": "eddm",
+        "name": "Munich Airport",
+        "aliases": [
+          "MUC",
+          "EDDM",
+          "München"
+        ],
+        "category": "airports",
+        "country": "DE",
+        "iata": "MUC",
+        "icao": "EDDM",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5033,
+          52.3667
+        ]
+      },
+      "properties": {
+        "id": "eddb",
+        "name": "Berlin Brandenburg Airport",
+        "aliases": [
+          "BER",
+          "EDDB"
+        ],
+        "category": "airports",
+        "country": "DE",
+        "iata": "BER",
+        "icao": "EDDB",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.0028,
+          53.6304
+        ]
+      },
+      "properties": {
+        "id": "eddh",
+        "name": "Hamburg Airport",
+        "aliases": [
+          "HAM",
+          "EDDH"
+        ],
+        "category": "airports",
+        "country": "DE",
+        "iata": "HAM",
+        "icao": "EDDH",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5479,
+          49.0097
+        ]
+      },
+      "properties": {
+        "id": "lfpg",
+        "name": "Paris Charles de Gaulle Airport",
+        "aliases": [
+          "CDG",
+          "LFPG"
+        ],
+        "category": "airports",
+        "country": "FR",
+        "iata": "CDG",
+        "icao": "LFPG",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5492,
+          47.4647
+        ]
+      },
+      "properties": {
+        "id": "lszh",
+        "name": "Zürich Airport",
+        "aliases": [
+          "ZRH",
+          "LSZH"
+        ],
+        "category": "airports",
+        "country": "CH",
+        "iata": "ZRH",
+        "icao": "LSZH",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5697,
+          48.1102
+        ]
+      },
+      "properties": {
+        "id": "loww",
+        "name": "Vienna International Airport",
+        "aliases": [
+          "VIE",
+          "LOWW",
+          "Schwechat"
+        ],
+        "category": "airports",
+        "country": "AT",
+        "iata": "VIE",
+        "icao": "LOWW",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2389,
+          41.8003
+        ]
+      },
+      "properties": {
+        "id": "lirf",
+        "name": "Leonardo da Vinci–Fiumicino Airport",
+        "aliases": [
+          "FCO",
+          "LIRF",
+          "Fiumicino"
+        ],
+        "category": "airports",
+        "country": "IT",
+        "iata": "FCO",
+        "icao": "LIRF",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5668,
+          40.4936
+        ]
+      },
+      "properties": {
+        "id": "lemd",
+        "name": "Adolfo Suárez Madrid–Barajas Airport",
+        "aliases": [
+          "MAD",
+          "LEMD",
+          "Barajas"
+        ],
+        "category": "airports",
+        "country": "ES",
+        "iata": "MAD",
+        "icao": "LEMD",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0833,
+          41.2974
+        ]
+      },
+      "properties": {
+        "id": "lebl",
+        "name": "Barcelona–El Prat Airport",
+        "aliases": [
+          "BCN",
+          "LEBL",
+          "El Prat"
+        ],
+        "category": "airports",
+        "country": "ES",
+        "iata": "BCN",
+        "icao": "LEBL",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1359,
+          38.7813
+        ]
+      },
+      "properties": {
+        "id": "lppt",
+        "name": "Humberto Delgado Airport",
+        "aliases": [
+          "LIS",
+          "LPPT",
+          "Lisbon"
+        ],
+        "category": "airports",
+        "country": "PT",
+        "iata": "LIS",
+        "icao": "LPPT",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7781,
+          40.6413
+        ]
+      },
+      "properties": {
+        "id": "kjfk",
+        "name": "John F. Kennedy International Airport",
+        "aliases": [
+          "JFK",
+          "KJFK"
+        ],
+        "category": "airports",
+        "country": "US",
+        "iata": "JFK",
+        "icao": "KJFK",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.4081,
+          33.9425
+        ]
+      },
+      "properties": {
+        "id": "klax",
+        "name": "Los Angeles International Airport",
+        "aliases": [
+          "LAX",
+          "KLAX"
+        ],
+        "category": "airports",
+        "country": "US",
+        "iata": "LAX",
+        "icao": "KLAX",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.9073,
+          41.9742
+        ]
+      },
+      "properties": {
+        "id": "kord",
+        "name": "O'Hare International Airport",
+        "aliases": [
+          "ORD",
+          "KORD"
+        ],
+        "category": "airports",
+        "country": "US",
+        "iata": "ORD",
+        "icao": "KORD",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.379,
+          37.6213
+        ]
+      },
+      "properties": {
+        "id": "ksfo",
+        "name": "San Francisco International Airport",
+        "aliases": [
+          "SFO",
+          "KSFO"
+        ],
+        "category": "airports",
+        "country": "US",
+        "iata": "SFO",
+        "icao": "KSFO",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6248,
+          43.6777
+        ]
+      },
+      "properties": {
+        "id": "cyyz",
+        "name": "Toronto Pearson International Airport",
+        "aliases": [
+          "YYZ",
+          "CYYZ",
+          "Pearson"
+        ],
+        "category": "airports",
+        "country": "CA",
+        "iata": "YYZ",
+        "icao": "CYYZ",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7798,
+          35.5494
+        ]
+      },
+      "properties": {
+        "id": "rjtt",
+        "name": "Tokyo Haneda Airport",
+        "aliases": [
+          "HND",
+          "RJTT",
+          "Haneda"
+        ],
+        "category": "airports",
+        "country": "JP",
+        "iata": "HND",
+        "icao": "RJTT",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.3864,
+          35.7647
+        ]
+      },
+      "properties": {
+        "id": "rjaa",
+        "name": "Narita International Airport",
+        "aliases": [
+          "NRT",
+          "RJAA",
+          "Narita"
+        ],
+        "category": "airports",
+        "country": "JP",
+        "iata": "NRT",
+        "icao": "RJAA",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9185,
+          22.308
+        ]
+      },
+      "properties": {
+        "id": "vhhh",
+        "name": "Hong Kong International Airport",
+        "aliases": [
+          "HKG",
+          "VHHH",
+          "Chek Lap Kok"
+        ],
+        "category": "airports",
+        "country": "HK",
+        "iata": "HKG",
+        "icao": "VHHH",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9915,
+          1.3644
+        ]
+      },
+      "properties": {
+        "id": "wsss",
+        "name": "Singapore Changi Airport",
+        "aliases": [
+          "SIN",
+          "WSSS",
+          "Changi"
+        ],
+        "category": "airports",
+        "country": "SG",
+        "iata": "SIN",
+        "icao": "WSSS",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1772,
+          -33.9461
+        ]
+      },
+      "properties": {
+        "id": "yssy",
+        "name": "Sydney Kingsford Smith Airport",
+        "aliases": [
+          "SYD",
+          "YSSY"
+        ],
+        "category": "airports",
+        "country": "AU",
+        "iata": "SYD",
+        "icao": "YSSY",
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.3644,
+          25.2528
+        ]
+      },
+      "properties": {
+        "id": "omdb",
+        "name": "Dubai International Airport",
+        "aliases": [
+          "DXB",
+          "OMDB"
+        ],
+        "category": "airports",
+        "country": "AE",
+        "iata": "DXB",
+        "icao": "OMDB",
+        "verified": true,
+        "source": "discovered"
+      }
+    }
+  ]
+}
